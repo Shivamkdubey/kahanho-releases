@@ -2,7 +2,7 @@
 
 A simple, free, voice-first family safety & location app. Just tap the mic and ask *"Shivam kahan hai?"* in your language and hear where they are right now — distance, traffic-aware ETA, and nearby landmark, spoken aloud.
 
-## Download Latest Version (v2.2.0)
+## Download Latest Version (v2.3.0)
 
 👉 **[Open Download Page (Recommended)](https://kahanho-424701857603.asia-east1.run.app/download)**
 
@@ -46,7 +46,7 @@ Future updates install right over the app without losing your sign-in, circles, 
 - **Share My Location** — Pick specific circle members (all selected by default), automatically enables high-accuracy GPS and resumes sharing, then notifies them with a **Listen** button.
 - **Ask to Enable Location** — Sends an instant urgent full-screen alert with a custom chime so a member can turn on high-precision location in one tap.
 - **Auto-Announce** — Optional per-member automatic spoken updates every X minutes (configurable by tap or voice command).
-- **Low Battery Alerts** — Optional notifications at 6% and 3% battery when a member is away from their Home.
+- **Low Battery Alerts** — Optional notifications at a customizable threshold (default 10%) and a full-screen critical alert at 3% battery when a member is away from their Home.
 - **Background Reliability** — Guided setup checklist for Always-On Location, Unrestricted Battery, Urgent Alerts, Circle, and Home, plus automatic restart on reboot and minimized silent background notification.
 
 ### Personalization & Updates
@@ -55,6 +55,6 @@ Future updates install right over the app without losing your sign-in, circles, 
 
 ## Key Details
 - **Platform:** Android 10.0+ (`com.kahanho.family`, `targetSdk 36`)
-- **Current Version:** `v2.2.0` (`versionCode 14`)
+- **Current Version:** `v2.3.0` (`versionCode 15`)
 - **Privacy Policy:** `/privacy.html`
 - **Download Page:** `/download`
