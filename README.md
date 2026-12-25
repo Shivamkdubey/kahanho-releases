@@ -1,24 +1,26 @@
-# KahanHo — Official Android Downloads
+# KahanHo
 
-A simple, free, voice-first family safety & location app. Ask in Hindi or English where your loved ones are right now.
-
-> This repository hosts **only** the compiled Android APK (`KahanHo.apk`). The application source code is private.
+Worried about your loved ones when they are out? Well not anymore... Just tap the mic and ask *"Shivam kaha hai?"* in your language and hear where they are right now — distance, traffic-aware ETA, and nearby landmark, spoken aloud.
 
 ## Download Latest Version (v2.2.0)
 
-👉 **[Friendly Download Page (Recommended)](https://kahanho-424701857603.asia-east1.run.app/download)**
+👉 **[Open Download Page (Recommended)](https://kahanho-424701857603.asia-east1.run.app/download)**
 
-Or download the APK directly (permanent link, never expires):
-**[Download KahanHo.apk](https://github.com/Shivamkdubey/kahanho-releases/raw/master/KahanHo.apk)**
+Direct APK download: **[KahanHo.apk](https://github.com/Shivamkdubey/kahanho-releases/raw/master/KahanHo.apk)**
 
-## 3-Step Install
+## Key Features
+- **One-Tap Voice Queries** — Ask from the app or the resizable Home Screen Mic Widget; no maps or typing needed.
+- **Smart Nicknames & Relations** — Supports family relations and personal nicknames, even with spelling or accent variations.
+- **Live Distance, ETA & Landmarks** — Speaks the nearest saved place or landmark plus travel time by walking, bike, or car.
+- **Multiple Family Circles** — Separate circles with independent sharing controls and admin tools.
+- **Share My Location & Urgent Alerts** — Share your live location with selected members, or send an instant full-screen prompt to turn on location.
+- **Auto-Announce & Low Battery Alerts** — Optional periodic spoken updates per member, plus 6% and 3% away-from-home battery alerts.
+- **Themes & Languages** — App language and voice language can be set independently, with light/dark mode and 5 color presets.
+
+## How to Install (4 simple steps)
 1. Tap the download link above.
-2. When finished, tap **Open** from the notification or bottom bar (no need to search the File Manager).
+2. When finished, tap **Open** from your browser notification or bottom bar.
 3. If prompted once, allow installs from your browser, then tap **Install**.
+4. Open **KahanHo** and follow the simple prompts to finish setup.
 
-Future updates install cleanly over the existing app without losing your sign-in, family circles, or saved places.
-
-## Official Signing Fingerprint
-- **Package:** `com.kahanho.family`
-- **Version:** `2.2.0` (`versionCode 14`)
-- **SHA-256:** `81:11:B0:56:22:11:17:1A:30:39:77:92:C2:A6:BC:3A:B0:27:4D:C1:68:CB:3B:02:B1:44:C5:AC:AB:1D:04:8C`
+Future updates install right over the app without losing your sign-in, circles, or saved places.
