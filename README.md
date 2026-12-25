@@ -1,6 +1,6 @@
 # KahanHo
 
-Worried about your loved ones when they are out? Well not anymore... Just tap the mic and ask *"Shivam kaha hai?"* in your language and hear where they are right now — distance, traffic-aware ETA, and nearby landmark, spoken aloud.
+A simple, free, voice-first family safety & location app. Just tap the mic and ask *"Shivam kahan hai?"* in your language and hear where they are right now — distance, traffic-aware ETA, and nearby landmark, spoken aloud.
 
 ## Download Latest Version (v2.2.0)
 
@@ -14,7 +14,7 @@ Direct APK download: **[KahanHo.apk](https://github.com/Shivamkdubey/kahanho-rel
 - **Live Distance, ETA & Landmarks** — Speaks the nearest saved place or landmark plus travel time by walking, bike, or car.
 - **Multiple Family Circles** — Separate circles with independent sharing controls and admin tools.
 - **Share My Location & Urgent Alerts** — Share your live location with selected members, or send an instant full-screen prompt to turn on location.
-- **Auto-Announce & Low Battery Alerts** — Optional periodic spoken updates per member, plus 6% and 3% away-from-home battery alerts.
+- **Auto-Announce & Low Battery Alerts** — Optional periodic spoken updates per member, plus low battery alerts when away from home.
 - **Themes & Languages** — App language and voice language can be set independently, with light/dark mode and 5 color presets.
 
 ## How to Install (4 simple steps)
