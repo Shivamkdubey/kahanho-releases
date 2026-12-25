@@ -16,17 +16,17 @@ Direct APK download: **[KahanHo.apk](https://github.com/Shivamkdubey/kahanho-rel
 - **Share My Location & Urgent Alerts** — Share your live location with selected members, or send an instant full-screen prompt to turn on location.
 - **Auto-Announce & Low Battery Alerts** — Optional periodic spoken updates per member, plus low battery alerts when away from home.
 - **Themes & Languages** — App language and voice language can be set independently, with light/dark mode and 5 color presets.
-- 
+
 ## How to Install (4 simple steps)
 1. Tap the download link above.
 2. When finished, tap **Open** from your browser notification or bottom bar.
 3. If prompted once, allow installs from your browser, then tap **Install**.
 4. Open **KahanHo** and follow the simple prompts to finish setup.
 
-Future updates install right over the app without losing your sign-in, circles, or saved places.
+_Future updates install right over the app without losing your sign-in, circles, or saved places._
 
 ## Tip
-**👍Add as many saved places as possible to get best results! 😉**
+**👍Add as many _Saved Places_ as possible to get best results! 😉**
 
 ## Core Features
 
