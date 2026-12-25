@@ -16,7 +16,7 @@ Direct APK download: **[KahanHo.apk](https://github.com/Shivamkdubey/kahanho-rel
 - **Share My Location & Urgent Alerts** — Share your live location with selected members, or send an instant full-screen prompt to turn on location.
 - **Auto-Announce & Low Battery Alerts** — Optional periodic spoken updates per member, plus low battery alerts when away from home.
 - **Themes & Languages** — App language and voice language can be set independently, with light/dark mode and 5 color presets.
-
+- 
 ## How to Install (4 simple steps)
 1. Tap the download link above.
 2. When finished, tap **Open** from your browser notification or bottom bar.
@@ -24,3 +24,37 @@ Direct APK download: **[KahanHo.apk](https://github.com/Shivamkdubey/kahanho-rel
 4. Open **KahanHo** and follow the simple prompts to finish setup.
 
 Future updates install right over the app without losing your sign-in, circles, or saved places.
+
+## Tip
+**👍Add as many saved places as possible to get best results! 😉**
+
+## Core Features
+
+### Voice & Accessibility
+- **Ask by Voice** — Tap the mic in the app or use the resizable **Home Screen Mic Widget** (scales from a 1×1 mic button up to quick member shortcuts).
+- **Live Transcription & Controls** — See what was heard on screen, with quick **Replay**, **Stop**, and **Open Map** buttons.
+- **Independent Languages** — Keep the app UI in English while speaking/announcing in Hindi (or Marathi, Bengali, Tamil, Telugu, Gujarati, Punjabi).
+- **Optional Gemini Voice & Understanding** — Users can optionally add their own Gemini API key for enhanced voice output and speech comprehension, with seamless built-in fallback.
+
+### Family Circles & Smart Location
+- **Multiple Circles** — Create or join multiple family circles with invite codes, independent location-sharing pause/resume controls, and admin role management.
+- **Nicknames & Relations** — Shared family relations (managed by admins) plus private personal nicknames per viewer, with fuzzy Indian-name matching.
+- **Accurate ETA & Landmarks** — Estimates time to each member's own Home (or a custom destination) using their travel mode (walk, bike, or car), announcing nearby saved places and landmarks.
+- **Saved Places Map Picker** — Pin and edit multiple places (including your explicit **My Home** location) directly on the map.
+
+### Safety, Alerts & Reliability
+- **Share My Location** — Pick specific circle members (all selected by default), automatically enables high-accuracy GPS and resumes sharing, then notifies them with a **Listen** button.
+- **Ask to Enable Location** — Sends an instant urgent full-screen alert with a custom chime so a member can turn on high-precision location in one tap.
+- **Auto-Announce** — Optional per-member automatic spoken updates every X minutes (configurable by tap or voice command).
+- **Low Battery Alerts** — Optional notifications at 6% and 3% battery when a member is away from their Home.
+- **Background Reliability** — Guided setup checklist for Always-On Location, Unrestricted Battery, Urgent Alerts, Circle, and Home, plus automatic restart on reboot and minimized silent background notification.
+
+### Personalization & Updates
+- **Themes** — Light, Dark, or Follow System, with 5 selectable color themes.
+- **In-App Update Alerts** — Automatically notifies users when a newer version is available, installing cleanly over the existing app without losing data.
+
+## Key Details
+- **Platform:** Android 10.0+ (`com.kahanho.family`, `targetSdk 36`)
+- **Current Version:** `v2.2.0` (`versionCode 14`)
+- **Privacy Policy:** `/privacy.html`
+- **Download Page:** `/download`
