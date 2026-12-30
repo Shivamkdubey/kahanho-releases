@@ -2,7 +2,7 @@
 
 A simple, free, voice-first family safety & location app. Just tap the mic and ask *"Shivam kahan hai?"* in your language and hear where they are right now — distance, traffic-aware ETA, and nearby landmark, spoken aloud.
 
-## Download Latest Version (v2.4.0)
+## Download Latest Version (v2.5.0)
 
 👉 **[Open Download Page (Recommended)](https://kahanho-424701857603.asia-east1.run.app/download)**
 
@@ -55,6 +55,6 @@ _Future updates install right over the app without losing your sign-in, circles,
 
 ## Key Details
 - **Platform:** Android 10.0+ (`com.kahanho.family`, `targetSdk 36`)
-- **Current Version:** `v2.4.0` (`versionCode 16`)
+- **Current Version:** `v2.5.0` (`versionCode 17`)
 - **Privacy Policy:** `/privacy.html`
 - **Download Page:** `/download`
