@@ -4,7 +4,7 @@ A simple, free, voice-first family safety & location app. Just tap the mic and a
 
 ## Download Latest Version (v2.5.0)
 
-👉 **[Open Download Page (Recommended)](https://kahanho-424701857603.asia-east1.run.app/download)**
+👉 **[Open Download Page (Recommended)](https://is.gd/KahanHo)**
 
 Direct APK download: **[KahanHo.apk](https://github.com/Shivamkdubey/kahanho-releases/raw/master/KahanHo.apk)**
 
@@ -57,4 +57,4 @@ _Future updates install right over the app without losing your sign-in, circles,
 - **Platform:** Android 10.0+ (`com.kahanho.family`, `targetSdk 36`)
 - **Current Version:** `v2.5.0` (`versionCode 17`)
 - **Privacy Policy:** `/privacy.html`
-- **Download Page:** `/download`
+- **Download Page:** [https://is.gd/KahanHo](https://is.gd/KahanHo) (`/download`)
